@@ -1,0 +1,27 @@
+services:
+  api:
+    build: .
+    container_name: dnd-api
+    ports:
+      - "8080:8080"
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/dnd
+    networks:
+      - dnd
+
+  prometheus:
+    image: prom/prometheus:latest
+    container_name: dnd-prometheus
+    ports:
+      - "9091:9090"
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml:ro 
+    networks:
+      - dnd
+    depends_on:
+      - api
+
+networks:
+  dnd:
+    external: true
+    name: dnd-db_default

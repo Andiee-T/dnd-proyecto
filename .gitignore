@@ -1,0 +1,11 @@
+# Compilados de Java / Maven
+target/
+*.class
+
+# Editores
+.vscode/
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db
