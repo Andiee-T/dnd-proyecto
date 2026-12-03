@@ -81,7 +81,7 @@ docker compose down        # en cada carpeta
 | Estado de la API | http://localhost:8080/actuator/health |
 | Métricas (formato Prometheus) | http://localhost:8080/actuator/prometheus |
 | Prometheus | http://localhost:9091 |
-| pgAdmin | http://localhost:5050 (contraseña de la BD: `dnd_pass`) |
+| pgAdmin | http://localhost:5050 (hace falta contraseña de la BD) |
 
 ### Endpoints de la API
 
