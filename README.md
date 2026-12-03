@@ -117,7 +117,6 @@ Una base de datos grande de D&D 5e pensada para sacar métricas interesantes:
 - **Actividad simulada:** 450 jugadores, 160 campañas, ~1.400 personajes, ~4.000 sesiones, ~26.000 hechizos lanzados y ~176.000 tiradas de d20.
 - Los datos tienen **sesgos realistas** (combinaciones raza/clase populares, hechizos favoritos, multiclases típicas...) y se generan con semilla fija, así que siempre salen iguales.
 
-Más detalle en [`dnd-db/README.md`](dnd-db/README.md).
 
 ---
 
